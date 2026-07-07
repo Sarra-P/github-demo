@@ -1,1 +1,1 @@
-Test Git Quick Start DEmo
+Test Git Quick Start Demo
